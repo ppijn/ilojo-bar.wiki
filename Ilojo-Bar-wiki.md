@@ -90,6 +90,37 @@ While Julian was continuing with the testing, I created the barman illustration 
 
 ### **Thursday 02/06/2022**
 Created a parallax effect on the bar so it moves smoothly with your cursor and put it in the website.
+```
+<div id="scene">
+          <div data-depth="-0.25">
+            <img
+              src="img/lamps.svg"
+              alt="Lamps on top of the bar"
+              class="lamps"
+            />
+          </div>
+          <div data-depth="-0.12">
+            <img src="img/Union.svg" alt="text bubble" class="bubble" />
+          </div>
+          <div data-depth="-0.1">
+            <img src="img/barman.svg" alt="Barman" class="man" />
+          </div>
+          <div data-depth="0.15">
+            <img src="img/bar.svg" alt="Bar with drinks" class="bar" />
+          </div>
+          <div data-depth="0.25">
+            <img src="img/stools.svg" alt="Stools to sit on" class="stools" />
+          </div>
+        </div>
+```
+And a very small bit of JavaScript
+```
+var scene = document.getElementById("scene");
+var parallaxInstance = new Parallax(scene);
+```
+
+
+I implemented a framework for the Parallax effect, and with the `data-depth` element in the html I was able to create the effect of parallax. 
 
 
 ### **Friday 03/06/2022**
@@ -97,6 +128,82 @@ On Friday we combined the two pages with each other. The home page included the 
 
 Later that day we had another meeting with Femke in which we, and the others, showed our prototypes so far and she gave us some feedback. She was very enthusiastic and gave us the thumbs up to continue. We of course have a long way to go and are definitely going to do a lot in the next sprint
 ![image](https://user-images.githubusercontent.com/99165909/172618865-9867d3db-079c-438a-a1be-eea2619939a9.png)
+
+I implemented the toggle to switch between 3d and 2d.
+```
+<form>
+   <label class="switch">
+        <input type="checkbox" />
+        <span class="slider round"></span>
+   </label>
+</form>
+```
+```
+.switch {
+  position: relative;
+  display: block;
+  margin: 0 auto;
+  width: 60px;
+  height: 34px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: var(--beige);
+  box-shadow: inset 2px 2px 10px var(--brown);
+  -webkit-transition: 0.4s;
+  transition: 0.4s;
+}
+
+.slider:focus {
+  box-shadow: inset 2px 2px 10px var(--brown);
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 26px;
+  width: 26px;
+  left: 4px;
+  bottom: 4px;
+  background-color: white;
+  -webkit-transition: 0.4s;
+  transition: 0.4s;
+}
+
+input:checked + .slider {
+  background-color: var(--brown);
+}
+
+input:focus + .slider {
+  box-shadow: 0 0 1px var(--brown);
+}
+
+input:checked + .slider:before {
+  -webkit-transform: translateX(26px);
+  -ms-transform: translateX(26px);
+  transform: translateX(26px);
+}
+
+.slider.round {
+  border-radius: 34px;
+}
+
+.slider.round:before {
+  border-radius: 50%;
+}
+```
 
 </details>
 
@@ -141,14 +248,68 @@ Today I started our coding of the new design. Meanwhile, Julian was finalizing t
 
 Today we had the code review and it went pretty good. I had some issues with the code and couldn't figure it out so the code review was actually pretty useful. The teacher looked at it and helped me a bit and together we figured it out. For some reason it didn't work because of the `z-index` that we put on an `a`.
 
+```
+main section:first-child {
+  position: relative;
+  width: 100vw;
+}
+
+main section:first-child img:first-child {
+  width: 100%;
+  z-index: 2;
+  height: auto;
+  position: relative;
+  pointer-events: none;
+}
+
+```
+
 ### **Thursday 16/06/2022**
 
-Implemented the new bar designs and finalized it togehter wth the stories, we finally got the hang of pushing and pulling and merging branches. 
+Implemented the new bar designs and finalized it together with the stories, we finally got the hang of pushing and pulling and merging branches. 
 
 </details>
 
 <details>
 <summary>Sprint 5️⃣</summary>
+
+### **Monday 20/06/2022**
+
+The last week was all about finishing up the project and putting the final touches to our project. We had our last meeting with Femke, we didn't have much to tell her but it went okay.Today we focused on performance and responsiveness for mobile. We scaled all the pictures down since our progressiveness was around 41 which is really bad. To improve on it we needed to compress our images to a right size. We did this and we still saw that our progressiveness is only 51 so the pictures didn't improve anything. Turns out we needed to change from `svg` to `png` since `svg` somehow still takes more time to load. 
+We had the last standup with Joost and he told us that we had to make it more clear where to click for the viewer. it needed to be very simple and immediately understandable to use for people who haven't seen the project yet. I added a small animation to the Ilojo Bar building so that the user knows that they have to click on that.
+```
+@keyframes lift {
+  0% { transform: translateY(0); }
+  5% { transform: translateY(-10px); } 
+  10% { transform: rotate(2deg); }
+  15% { transform: rotate(-2deg); }
+  20% { transform: translateY(1px); }
+  30% { transform: translateY(0); }
+  40% { transform: translateY(0); }
+  100% { transform: translateY(0); } 
+}
+```
+As for the Bar area we forgot to add a small sentence from the barman that said: "let me tell you a story about..." so the viewers know that the stories come from the Barman.
+
+### **Tuesday 21/06/2022**
+
+Today started out rough since during one of our merges something went wrong, and all our process got deleted and our code reverted to a way older version. So we had to start our day with reverting the code back to the version we ended on. This took quite some time and Julian and I worked on it together to figure it out. 
+
+### **Wednesday 22/06/2022**
+
+Today we wanted to implemented a service worker and focus on progressive enhancement. I put some @supports in our css:
+```
+@ support here...
+```
+and we implemented a simple service worker so that cashing works. This would be very good since the internet in Nigeria isn't the best and with a service worker they would be able to view it offline as well. I updated the README.md and the Design Rationale and also went back in the Product Biography.
+
+### **Thursday 23/06/2022**
+
+Today it was the last day and we wanted to really tidy up the project. We finished the documentation and uploaded the project onto heroku
+
+'''link to heroku '''
+
+
 </details>
 
 
