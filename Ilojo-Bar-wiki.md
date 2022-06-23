@@ -34,6 +34,123 @@ As for the design, we want it to have an old-school yet modern touch to it. It n
 
 ### Explaining the code 
 
+<details>
+<summary>Home Page 🏠</summary>
+
+For the home page we tried to keep it very simple, having as little JavaScript as possible. We wanted to keep it semantically correct so that it is even accessible by people with bad eyesight
+```
+<body class="home-page">
+<main>
+  <section class="ilojo-area">
+    <img src="img/ilojoenvirpng.png" srcset="img/ilojoenvirpng.webp" alt="ilojo bar street" />
+    <a href="/bar">
+      <img src="img/ilojobarfallback.png" srcset="img/ilojobarfallback.webp" alt="2d view of building" />
+    </a>
+  </section>
+  <section class="welcome-sign">
+    <div class="sign">
+      <h1><span>WELCOME TO</span><span>ILOJO BAR</span></h1>
+      <p>EXPERIENCE THE STORIES</p>
+      <address>Tinubu Square, Lagos</address>
+    </div>
+    <img src="img/poles-sign.png" srcset="img/poles-sign.webp" alt="poles" />
+  </section>
+</main>
+
+```
+It is all very simple and compact but it looks exactly like the design and we made sure it gave a nice sphere with all the right emotions fitting this project. Using warm colors and visually pleasing fonts and images. 
+
+</details>
+
+<details>
+<summary>Bar Page 🍹</summary>
+
+For the Bar Page we used `ejs` to load our data. We decided to go for the bar feel including a menu as the navigation system. We positioned the bar pieces correctly so that it is responsive (for mobile) and that it still looks the way we want. For the Menu we used a display flex to position them in a row and put horizontal scroll on. this way you are allowed to scroll freely between the stories. 
+
+```
+<body class="bar-page">
+  <header>
+    <a href="/" class="back">
+      <img src="img/back-button.png" srcset="img/back-button.webp" alt="back arrow" />
+    </a>
+    <h1>ILOJO BAR</h1>
+  </header>
+  <main>
+    <ul class="bar-area">
+      <li>
+        <img src="img/lamps.png" srcset="img/lamps.webp" alt="Lamps on top of the bar" class="lamps" />
+      </li>
+      <li>
+        <p>Want to hear a story? Choose a story on the menu!</p>
+      </li>
+      <li>
+        <img src="img/barman.png" srcset="img/barman.webp" alt="Barman" class="man" />
+      </li>
+      <li>
+        <img src="img/bar.png" srcset="img/bar.webp" alt="Bar with drinks" class="bar" />
+      </li>
+      <li>
+        <img src="img/stools.png" srcset="img/stools.png" alt="Stools to sit on" class="stools" />
+      </li>
+    </ul>
+  </main>
+  <footer>
+    <ol class="menu">
+      <li>
+        <legend>Swipe to discover!</legend>
+        <img src="img/swipe.png" srcset="img/swipe.webp" alt="swipe icon">
+      </li>
+      <% stories.forEach(story => { %>
+      <% let storyTitle = story.title.split(' ').join('_').toLowerCase() %>
+      <li>
+        <img src="<%= story.img %>" alt="<%= storyTitle %>">
+        <a href="/<%= storyTitle %>"><h2><%- story.title %></h2></a>
+        <a href="/<%= storyTitle %>">Discover</a>
+      </li>
+      <% }) %>
+    </ol>
+    <img src="img/hands.png" srcset="img/hands.webp" alt="hands that hold the menu" />
+  </footer>
+```
+
+</details>
+
+<details>
+
+<summary>Story Page 📔</summary>
+
+For the Story page we decided to keep it simple. Split the text into paragraphs, add the images and give the title a nice styling.
+We did order the pictures so that they are separated through the page. We then (with CSS) tilted some of the images and moved them a little so that there is a little variation in the design. 
+
+In the image tags it says `onerror="this.style.display='none'"` because when there are only, for example, 3 pictures in the API, we want to hide the other tags so that they don't interfere with the codes. We added this on all images in the text. 
+
+```
+<body class="story-page">
+    <header>
+        <a href="/bar" class="back">
+            <img src="img/back-button.png" srcset="img/back-button.webp" alt="back arrow" />
+        </a>
+        <img
+          src="img/wood-sign.png" srcset="img/wood-sign.webp" alt="wooden ilojo bar sign attached to ropes" class="wood-sign">
+        <% let storyTitle = singleStory.title.split(' ').join('_').toLowerCase() %>           
+        <h1><%- singleStory.title %></h1>
+    </header>
+    <main>
+        <% singleStory.text.forEach(paragraph => { %>
+        <p><%- paragraph.text %></p>
+        <% }) %>
+        <img src="<%- singleStory.images[0].url %>" onerror="this.style.display='none'" alt="">
+        <img src="<%- singleStory.images[1].url %>" onerror="this.style.display='none'" alt="">
+        <img src="<%- singleStory.images[2].url %>" onerror="this.style.display='none'" alt="">
+        <img src="<%- singleStory.images[3].url %>" onerror="this.style.display='none'" alt="">
+        <img src="<%- singleStory.images[4].url %>" onerror="this.style.display='none'" alt="">
+        <img src="<%- singleStory.images[5].url %>" onerror="this.style.display='none'" alt="">
+        <img src="<%- singleStory.images[6].url %>" onerror="this.style.display='none'" alt="">
+    </main>
+```
+
+
+</details>
 
 # Product Biography 📚
 
@@ -306,7 +423,7 @@ and we implemented a simple service worker so that cashing works. This would be 
 
 ### **Thursday 23/06/2022**
 
-Today it was the last day and we wanted to really tidy up the project. We finished the documentation and uploaded the project onto heroku
+Today it was the last day and we wanted to really tidy up the project. We finished the documentation and uploaded the project onto heroku.
 
 '''link to heroku '''
 
