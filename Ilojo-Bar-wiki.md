@@ -334,6 +334,8 @@ Today it was the last day and we wanted to really tidy up the project. We finish
 <summary> Progressive Web App 🖥 </summary>
 
 * We added an service worker
+<img width="1440" alt="performance" src="https://user-images.githubusercontent.com/99165909/175285612-237a0951-965d-4448-8995-3691dff0b28a.png">
+
 
 </details>
 
