@@ -1,4 +1,3 @@
-# Design rationale 🖌
 
 **Table of Contents**
 
