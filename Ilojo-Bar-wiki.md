@@ -299,10 +299,7 @@ Today started out rough since during one of our merges something went wrong, and
 
 Today we wanted to implemented a service worker and focus on progressive enhancement. Since we chaned the images to WebP format we needed to create a fallback option if the browser doesn't support WebP. The first thing it gets is the `source` and for the fallback it gets the `img`
 ```
-<picture>
-  <source srcset="img/ilojobar.webp"/>
-  <img src="img/ilojobar.png" alt="ilojo bar building"/> 
-</picture>
+  <img src="img/ilojobar.png" srcset="img/ilojobar.webp" alt="ilojo bar building"/> 
 ```
 and we implemented a simple service worker so that cashing works. This would be very good since the internet in Nigeria isn't the best and with a service worker they would be able to view it offline as well. I updated the README.md and the Design Rationale and also went back in the Product Biography.
 
