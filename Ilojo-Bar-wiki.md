@@ -316,25 +316,47 @@ Today it was the last day and we wanted to really tidy up the project. We finish
 <details>
 <summary> Web App from Scratch 🔜</summary>
 
+* I couldn't really implement anything
+ 
 </details>
 
 <details>
 <summary> CSS to the rescue 🎨 </summary>
+
+* I added an animation using @keyframes, I have never really tried it before. 
+* Made sure it is really nicely useable wit hovers and focus states
+
 </details>
 
 <details>
 <summary> Progressive Web App 🖥 </summary>
+
+* We added an service worker
+
 </details>
 
 <details>
 <summary> Browser Technologies 📱 </summary>
+
+* Made it progressive enhancement, we made sure it also works without JavaScript and CSS. The main function works.
+* We added AR just for the extra but of course we didn't need it.
+* We tested it on the corresponding browsers that they use in Nigeria: Chrome (50%), Opera (30%), Safari (8%). 
+* added an @supports since not every browser support ...
+
 </details>
 
 <details>
 <summary> Realtime Web ⌚ </summary>
+
+* There was nothing to implement from Realtime web.
+
 </details>
 
 <details>
 <summary> Human Centered Design 👩‍🦯 </summary>
+
+* We made it fit to the target audience really good
+* However, we couldn't test it since our target audience is based in Nigeria, and we can't just go there sadly.
+
 </details>
 
