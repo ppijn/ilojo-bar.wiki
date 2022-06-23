@@ -34,6 +34,7 @@ As for the design, we want it to have an old-school yet modern touch to it. It n
 
 ### Explaining the code 
 
+
 # Product Biography 📚
 
 [Link to the Project Board](https://github.com/users/ppijn/projects/1/views/1)
