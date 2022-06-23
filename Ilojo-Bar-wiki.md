@@ -316,7 +316,9 @@ Today it was the last day and we wanted to really tidy up the project. We finish
 <details>
 <summary> Web App from Scratch 🔜</summary>
 
-* I couldn't really implement anything
+* Used correct design principles
+* Code structure in the CSS and semantically correct HTML
+* It also works on GitHub
  
 </details>
 
