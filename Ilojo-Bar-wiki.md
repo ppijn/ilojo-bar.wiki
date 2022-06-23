@@ -211,7 +211,7 @@ input:checked + .slider:before {
 <summary>Sprint 3️⃣</summary>
 
 ### **Tuesday 07/06/2022**
-We worked from home and I did some design stuff
+We worked from home and I did some more designing on all the pages
 
 ### **Wednesday 08/06/2022**
 We had two reviews today: Code review and Design review. 
