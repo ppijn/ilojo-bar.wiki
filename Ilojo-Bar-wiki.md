@@ -309,7 +309,32 @@ Today it was the last day and we wanted to really tidy up the project. We finish
 
 '''link to heroku '''
 
+</details>
+
+# Reflection
+
+<details>
+<summary> Web App from Scratch 🔜</summary>
 
 </details>
 
+<details>
+<summary> CSS to the rescue 🎨 </summary>
+</details>
+
+<details>
+<summary> Progressive Web App 🖥 </summary>
+</details>
+
+<details>
+<summary> Browser Technologies 📱 </summary>
+</details>
+
+<details>
+<summary> Realtime Web ⌚ </summary>
+</details>
+
+<details>
+<summary> Human Centered Design 👩‍🦯 </summary>
+</details>
 
