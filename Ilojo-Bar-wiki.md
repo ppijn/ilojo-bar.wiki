@@ -297,9 +297,12 @@ Today started out rough since during one of our merges something went wrong, and
 
 ### **Wednesday 22/06/2022**
 
-Today we wanted to implemented a service worker and focus on progressive enhancement. I put some @supports in our css:
+Today we wanted to implemented a service worker and focus on progressive enhancement. Since we chaned the images to WebP format we needed to create a fallback option if the browser doesn't support WebP. The first thing it gets is the `source` and for the fallback it gets the `img`
 ```
-@ support here...
+<picture>
+  <source srcset="img/ilojobar.webp"/>
+  <img src="img/ilojobar.png" alt="ilojo bar building"/> 
+</picture>
 ```
 and we implemented a simple service worker so that cashing works. This would be very good since the internet in Nigeria isn't the best and with a service worker they would be able to view it offline as well. I updated the README.md and the Design Rationale and also went back in the Product Biography.
 
