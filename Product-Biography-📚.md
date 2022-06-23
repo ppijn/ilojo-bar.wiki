@@ -235,6 +235,8 @@ main section:first-child img:first-child {
 ### **Thursday 16/06/2022**
 
 Implemented the new bar designs and finalized it together with the stories, we finally got the hang of pushing and pulling and merging branches. 
+I designed and coded the Loading state for our project, which can be found in this codepen:
+[Loading state](https://codepen.io/ppijn/pen/NWyZJgM?editors=1100) 
 
 </details>
 
