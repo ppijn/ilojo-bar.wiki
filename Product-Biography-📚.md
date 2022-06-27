@@ -359,9 +359,5 @@ I didn't really like this course at first, since it didn't involve that much of 
 
 I would've loved to use this course in the Meesterproef but since our target audience were Nigerians we really didn't get the chance to do so. However, I still feel like we connected with the people of Nigeria and really put their feelings into our project.
 
-
-* We made it fit to the target audience really good
-* However, we couldn't test it since our target audience is based in Nigeria, and we can't just go there sadly.
-
 </details>
 
