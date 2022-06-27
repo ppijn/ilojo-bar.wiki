@@ -286,22 +286,39 @@ Today it was the last day and we wanted to really tidy up the project. We finish
 <details>
 <summary> Web App from Scratch 🔜</summary>
 
-* Used correct design principles
-* Code structure in the CSS and semantically correct HTML
-* It also works on GitHub
+I keep sayin that I am new to this whole coding stuff, but I have to since I learned so much since the beginning of this minor. For this course in particular, I learned how to keep my code clean and keep the structure nice and use semantically correct HTML. With JavaScript, I had to learn everything from scratch. During this course I learned how to keep my JavaScript pretty using modules. This is something I am definitely going to keep doing in the future. I really like designing, but I can sometimes do it a little too much. Not making sense in the structure and keep a nice hierarchy. Lead the readers to a certain point. We learned what an API is, well at least I did, and learned how to implement it into your website. 
+
+**Conclusion:**
+
+Seeing how a basic structure works and learning right from the beginning how to keep your code structured and not making it messy was very helpful.
  
 </details>
 
 <details>
 <summary> CSS to the rescue 🎨 </summary>
 
-* I added an animation using @keyframes, I have never really tried it before. 
-* Made sure it is really nicely useable wit hovers and focus states
+CSS was already my favorite part of coding, I really like giving the website its life and there is no better way to do that then CSS. Other then that CSS has its many different ways to use it. The thing I learned and liked to challenge myself on was 3d transformation. I chose to challenge myself since I wanted to get better at CSS. I learned multiple new techniques like `nth:child` `:root` `var()` `calc()` and many more. I really enjoyed this course and learned a lot. I realized that starting over is not only a bad feeling but also a really helpful feeling. 
+
+During the Meesterproef, I really enjoyed putting my CSS knowledge into the project and also still learning more everyday, like `pointer-events` `filter()`. I love creating interactions using CSS on hover or add nice little details like animations to unnecessary things.  
+
+**Conclusion:**
+
+CSS is my strongest side but I still struggle on most bits. CSS is something I really like focusing on and I would chose CSS above JS instantly. 
 
 </details>
 
 <details>
 <summary> Progressive Web App 🖥 </summary>
+
+Making your apps performance is key. During this course we learned to work with Node.js, and how to render HTML using EJS. I would say this course together with Browser Technologies and Human Centered Design were most useful during our Meesterproef. In Nigeria the internet connection isn't the best, so since we now knew how to implement service workers and learned how to improve your websites performance this came in really handy during the project. Now, people in Lagos can even view our website without having any internet connection (if they already visited the website before).
+
+I never knew performance was something developers look into at all, I now know that this and accessibility are some things that are a giant must when creating your website. I for some reason kind of like looking at the performance of a website. It makes it so much nicer to experience. 
+
+**Conclusion:**
+
+I learned the difference between client and server side and now know when to use server side and when client side and why it is good for some aspects. 
+
+
 
 * We added an service worker
 <img width="1440" alt="performance" src="https://user-images.githubusercontent.com/99165909/175285612-237a0951-965d-4448-8995-3691dff0b28a.png">
