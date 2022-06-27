@@ -329,22 +329,36 @@ I learned the difference between client and server side and now know when to use
 <details>
 <summary> Browser Technologies 📱 </summary>
 
-* Made it progressive enhancement, we made sure it also works without JavaScript and CSS. The main function works.
-* We added AR just for the extra but of course we didn't need it.
-* We tested it on the corresponding browsers that they use in Nigeria: Chrome (50%), Opera (30%), Safari (8%). 
-* added an @supports since not every browser support ...
+The goal of this course is to make your website useable for everyone, whether they are using the newest browser or even the oldest, if they have the fastest mobile or the slowest. This course wants you to really take those in mind that don't have it all like we have here for example. The people in Nigeria can sometimes not have it all. So this course was very important for our project, we needed to keep in mind which devices they use mostly and what browsers they will visit the website on. We made sure to test it on other devices and on the main browsers they use there. 
+
+I enjoyed this course since it didn't require me to know everything about JavaScript but actually to try and keep away from it as much as possible and only add it when necessary or when you want to further liven your website after the core functionality is done. We were really careful when coding since we didn't want the website to now work there. Keeping the website simple yet original and functional. Our CSS actually didn't need much repairing since it was already very well supported. 
+
+**Conclusion:**
+
+Making sure your website is useable for each and every user is key to having a good website. I really enjoyed finicking and testing my app to see what works best and in the end it came out very well supported. 
 
 </details>
 
 <details>
 <summary> Realtime Web ⌚ </summary>
 
-* There was nothing to implement from Realtime web.
+This course was extremely fun and I learned a lot during this course. I learned how to make your website multi-user friendly and I never imagined that I was capable of creating such a fun game myself using the techniques learned in this course. Having so much freedom in deciding your ideas was the most fun I had with a course this minor. As for the Meesterproef project, we didn't get to implement anything that this course had to offer. We didn't have to make it so that you could chat or anything like that, which was really sad. If there was something cool to implement in the website that involved real-time events, I would've definitely done so but sadly that was not the case.
+
+Conclusion:
+
+This course was so much fun and it really was something that I want to work with later when I will create my own work. I can look back as this project and be very proud of it the most since I really put a lot of effort in it and I really like the result
 
 </details>
 
 <details>
 <summary> Human Centered Design 👩‍🦯 </summary>
+
+I didn't really like this course at first, since it didn't involve that much of the things I like. We were given a case of an individual that we had to create a project for, and I was given someone with a very bad eyesight. Immediately I was bummed about it since I LOVE designing so much. But in the end, this is something I actually really enjoyed. My original studies is all about testing and prototyping and I remembered how much fun it is just to talk with the people and see their smile when they like it. 
+
+**Conclusion:**
+
+I would've loved to use this course in the Meesterproef but since our target audience were Nigerians we really didn't get the chance to do so. However, I still feel like we connected with the people of Nigeria and really put their feelings into our project.
+
 
 * We made it fit to the target audience really good
 * However, we couldn't test it since our target audience is based in Nigeria, and we can't just go there sadly.
